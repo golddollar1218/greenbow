@@ -3,139 +3,143 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GREENBOW — Write Your Story | $GREENBOW</title>
-  <meta name="description" content="GREENBOW — Create. Inspire. Empower. Write your story with $GREENBOW on Uniswap." />
-  <meta property="og:title" content="GREENBOW — Write Your Story | $GREENBOW" />
-  <meta property="og:description" content="Create. Inspire. Empower. $GREENBOW on Uniswap." />
+  <title>GREENBOW — AI Agents for Robinhood Chain | $GREENBOW</title>
+  <meta name="description" content="GREENBOW — AI agents and distributed inference for Robinhood Chain. Deploy autonomous agents that trade tokenized stocks onchain." />
+  <meta property="og:title" content="GREENBOW — AI Agents for Robinhood Chain" />
+  <meta property="og:description" content="AI agents and distributed inference for Robinhood Chain. $GREENBOW on Uniswap." />
   <meta property="og:image" content="banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="asset/favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="asset/quill-mark.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
+  <canvas id="pixel-field" class="pixel-field" aria-hidden="true"></canvas>
 
-  <header class="site-header">
-    <nav class="nav">
-      <a href="#top" class="nav-brand">
-        <img src="asset/quill-lime.svg" alt="" class="nav-mark" />
-        <span class="nav-wordmark">GREENBOW</span>
+  <div class="shell">
+    <aside class="rail" id="rail">
+      <a href="#cinema" class="rail-brand">
+        <img src="logo.png" alt="" class="rail-mark" />
+        <span class="rail-word">GREENBOW</span>
       </a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#chart">Chart</a></li>
-        <li><a href="#buy">Buy</a></li>
-        <li class="nav-socials">
-          <a href="https://x.com/Greenbow_X" data-twitter target="_blank" rel="noopener noreferrer" class="nav-social" aria-label="X / Twitter">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://app.uniswap.org/swap?inputCurrency=eth&outputCurrency=0x6f781fa5980e5576f754b37fd929499fdc434558&chain=mainnet" data-pumpfun target="_blank" rel="noopener noreferrer" class="nav-cta">Buy $GREENBOW</a>
-        </li>
-      </ul>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+
+      <nav class="rail-nav" aria-label="Primary">
+        <a href="#cinema" class="rail-link is-active" data-nav>Launch</a>
+        <a href="#manifest" class="rail-link" data-nav>Protocol</a>
+        <a href="#terminal" class="rail-link" data-nav>Token</a>
+        <a href="#signal" class="rail-link" data-nav>Market</a>
+      </nav>
+
+      <div class="rail-foot">
+        <a href="https://x.com/Greenbow_X" data-twitter target="_blank" rel="noopener noreferrer" class="rail-x" aria-label="X / Twitter">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://app.uniswap.org/swap?inputCurrency=eth&outputCurrency=0x6f781fa5980e5576f754b37fd929499fdc434558&chain=mainnet" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-primary rail-cta">Buy $GREENBOW</a>
+      </div>
+
+      <button class="rail-toggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
-    </nav>
-  </header>
+    </aside>
 
-  <section class="hero" id="top">
-    <div class="hero-visual" aria-hidden="true">
-      <img src="banner.png" alt="" class="hero-banner" />
-      <div class="hero-veil"></div>
-    </div>
-    <div class="hero-content">
-      <p class="hero-brand">
-        <img src="asset/quill-lime.svg" alt="" class="hero-quill" />
-        GREENBOW
-      </p>
-      <h1 class="hero-title">Write Your Story</h1>
-      <p class="hero-lede">The energy to create, inspire, and empower — live as $GREENBOW on Uniswap.</p>
-      <div class="hero-actions">
-        <a href="https://app.uniswap.org/swap?inputCurrency=eth&outputCurrency=0x6f781fa5980e5576f754b37fd929499fdc434558&chain=mainnet" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-primary">Buy $GREENBOW</a>
-        <a href="#about" class="btn btn-ghost">Meet GREENBOW</a>
-      </div>
-    </div>
-  </section>
-
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <span><img src="asset/quill-on-lime.svg" alt="" /> Create</span>
-      <span class="ticker-sep">|</span>
-      <span><img src="asset/quill-on-lime.svg" alt="" /> Inspire</span>
-      <span class="ticker-sep">|</span>
-      <span><img src="asset/quill-on-lime.svg" alt="" /> Empower</span>
-      <span class="ticker-sep">|</span>
-      <span>$GREENBOW</span>
-      <span class="ticker-sep">|</span>
-      <span>Write Your Story</span>
-      <span class="ticker-sep">|</span>
-      <span><img src="asset/quill-on-lime.svg" alt="" /> Create</span>
-      <span class="ticker-sep">|</span>
-      <span><img src="asset/quill-on-lime.svg" alt="" /> Inspire</span>
-      <span class="ticker-sep">|</span>
-      <span><img src="asset/quill-on-lime.svg" alt="" /> Empower</span>
-      <span class="ticker-sep">|</span>
-      <span>$GREENBOW</span>
-      <span class="ticker-sep">|</span>
-      <span>Write Your Story</span>
-      <span class="ticker-sep">|</span>
-    </div>
-  </div>
-
-  <main>
-    <section class="section about" id="about">
-      <div class="container about-layout">
-        <div class="about-portrait reveal">
-          <img src="logo.png" alt="GREENBOW — the face of $GREENBOW" />
+    <div class="stage">
+      <section class="cinema" id="cinema">
+        <div class="cinema-visual">
+          <img src="banner.png" alt="" class="cinema-banner" />
+          <div class="cinema-fade"></div>
         </div>
-        <div class="about-copy reveal">
-          <p class="eyebrow">
-            <img src="asset/quill-lime.svg" alt="" />
-            The Character
-          </p>
-          <h2 class="section-title"><span class="lime">About GREENBOW.</span></h2>
-          <p class="section-text">
-            greenbow is an ai agent platform on robinhood chain. deploy autonomous agents that trade tokenized stocks for you. everything runs onchain, non-custodial, your wallet your keys
-          </p>git 
+        <div class="cinema-dock">
+          <p class="cinema-brand">GREENBOW</p>
+          <h1 class="cinema-title">Aim. Deploy. Trade.</h1>
+          <p class="cinema-lede">AI agents and distributed inference for Robinhood Chain.</p>
+          <div class="cinema-actions">
+            <a href="https://app.uniswap.org/swap?inputCurrency=eth&outputCurrency=0x6f781fa5980e5576f754b37fd929499fdc434558&chain=mainnet" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-primary">Buy $GREENBOW</a>
+            <a href="#manifest" class="btn btn-ghost">Enter protocol</a>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <img src="asset/divider-strip.png" alt="" class="band-divider" aria-hidden="true" />
-
-    <section class="section contract" id="contract">
-      <div class="container narrow reveal">
-        <p class="eyebrow center">
-          <img src="asset/quill.svg" alt="" />
-          On-chain
-        </p>
-        <h2 class="section-title center">Token Address</h2>
-        <div class="ca-box">
-          <code id="ca-display" class="ca-address">Loading...</code>
-          <button id="copy-ca" class="btn btn-primary btn-copy" type="button" title="Copy address">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
-            <span>Copy</span>
-          </button>
+      <section class="manifest" id="manifest">
+        <div class="manifest-grid">
+          <div class="manifest-mark reveal">
+            <img src="logo.png" alt="GREENBOW pixel bow" />
+            <div class="manifest-dust" aria-hidden="true"></div>
+          </div>
+          <div class="manifest-copy reveal">
+            <p class="kicker">01 — Protocol</p>
+            <h2 class="display">Autonomous agents.<br />Your wallet. Your keys.</h2>
+            <p class="lede">
+              Greenbow is an AI agent platform on Robinhood Chain. Deploy agents that trade tokenized stocks for you — fully onchain, non-custodial.
+            </p>
+            <ul class="traits">
+              <li>Onchain</li>
+              <li>Autonomous</li>
+              <li>Non-custodial</li>
+            </ul>
+          </div>
         </div>
-        <p id="copy-toast" class="copy-toast" role="status" aria-live="polite"></p>
-      </div>
-    </section>
+      </section>
 
-    <section class="section chart-section" id="chart">
-      <div class="container reveal">
-        <p class="eyebrow">
-          <img src="asset/quill-lime.svg" alt="" />
-          Live Chart
-        </p>
-        <h2 class="section-title center">DexScreener</h2>
-        <p class="section-sub center">Watch $GREENBOW move in real time. Not financial advice.</p>
-        <div class="chart-frame">
+      <section class="terminal" id="terminal">
+        <div class="terminal-head reveal">
+          <p class="kicker">02 — Token</p>
+          <h2 class="display">Contract &amp; path in</h2>
+        </div>
+
+        <div class="terminal-board">
+          <div class="ca-panel reveal">
+            <p class="panel-label">Contract address</p>
+            <div class="ca-row">
+              <code id="ca-display" class="ca-address">Loading...</code>
+              <button id="copy-ca" class="btn btn-primary btn-copy" type="button" title="Copy address">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+                <span>Copy</span>
+              </button>
+            </div>
+            <p id="copy-toast" class="copy-toast" role="status" aria-live="polite"></p>
+            <div class="ca-actions">
+              <a href="https://app.uniswap.org/swap?inputCurrency=ETH&outputCurrency=0x6f781fa5980e5576f754b37fd929499fdc434558&chain=mainnet" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-dark">Open Uniswap</a>
+              <a href="https://x.com/Greenbow_X" data-twitter target="_blank" rel="noopener noreferrer" class="btn btn-outline">Follow on X</a>
+            </div>
+          </div>
+
+          <ol class="path reveal">
+            <li>
+              <span class="path-n">01</span>
+              <div>
+                <h3>Wallet</h3>
+                <p>Use an Ethereum wallet. Fund it with ETH.</p>
+              </div>
+            </li>
+            <li>
+              <span class="path-n">02</span>
+              <div>
+                <h3>Paste CA</h3>
+                <p>Open Uniswap and paste the verified $GREENBOW contract.</p>
+              </div>
+            </li>
+            <li>
+              <span class="path-n">03</span>
+              <div>
+                <h3>Swap</h3>
+                <p>ETH → $GREENBOW. Check the address, then confirm.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="signal" id="signal">
+        <div class="signal-head reveal">
+          <p class="kicker">03 — Market</p>
+          <h2 class="display">Live signal</h2>
+          <p class="lede signal-note">Watch $GREENBOW on DexScreener. Not financial advice.</p>
+        </div>
+        <div class="signal-frame reveal">
           <div id="chart-placeholder" class="chart-placeholder hidden">
             <p>Set your token address in <code>script.js</code> to enable the live chart.</p>
           </div>
@@ -147,61 +151,28 @@
             loading="lazy"
           ></iframe>
         </div>
-        <div class="chart-link-wrap">
+        <div class="signal-link">
           <a id="dexscreener-link" href="#" target="_blank" rel="noopener noreferrer" class="text-link">
             Open full chart on DexScreener →
           </a>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section buy" id="buy">
-      <div class="container">
-        <p class="eyebrow center">
-          <img src="asset/quill-on-lime.svg" alt="" />
-          How to Buy
+      <footer class="foot">
+        <div class="foot-brand">
+          <img src="logo.png" alt="" />
+          <div>
+            <strong>GREENBOW</strong>
+            <span>AI agents · Robinhood Chain · $GREENBOW</span>
+          </div>
+        </div>
+        <p class="foot-note">
+          $GREENBOW is a meme token with no intrinsic value or expectation of financial return.
+          This is not financial advice. DYOR. Community-driven.
         </p>
-        <h2 class="section-title center">Get Your <span class="lime">$GREENBOW</span></h2>
-        <div class="steps">
-          <article class="step reveal">
-            <span class="step-num">01</span>
-            <h3>Wallet</h3>
-            <p>Set up a wallet that supports Ethereum. Fund it with ETH.</p>
-          </article>
-          <article class="step reveal">
-            <span class="step-num">02</span>
-            <h3>Uniswap</h3>
-            <p>Open Uniswap, connect your wallet, and paste the verified $GREENBOW contract.</p>
-          </article>
-          <article class="step reveal">
-            <span class="step-num">03</span>
-            <h3>Swap</h3>
-            <p>Swap ETH → $GREENBOW. Double-check the address, then confirm.</p>
-          </article>
-        </div>
-        <div class="buy-cta">
-          <a href="https://app.uniswap.org/swap?inputCurrency=ETH&outputCurrency=0x6f781fa5980e5576f754b37fd929499fdc434558&chain=mainnet" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Buy on Uniswap</a>
-          <a href="https://x.com/Greenbow_X" data-twitter target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">Follow on X</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="logo.png" alt="" class="footer-logo" />
-        <div>
-          <strong>GREENBOW</strong>
-          <span>Write Your Story · $GREENBOW</span>
-        </div>
-      </div>
-      <p class="footer-disclaimer">
-        $GREENBOW is a meme token with no intrinsic value or expectation of financial return.
-        This is not financial advice. DYOR. Community-driven.
-      </p>
+      </footer>
     </div>
-  </footer>
+  </div>
 
   <script src="script.js"></script>
 </body>
